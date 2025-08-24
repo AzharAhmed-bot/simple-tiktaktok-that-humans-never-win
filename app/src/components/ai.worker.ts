@@ -6,12 +6,7 @@ type Cell = Player | null;
 type BoardState = Cell[][];
 type Action = [number, number];
 
-// Simplified log types for the summary
-interface SummaryLog {
-  type: "summary";
-  moveScores: { action: Action; score: number }[];
-  maxDepth: number;
-}
+
 
 const X: Player = "X";
 const O: Player = "O";

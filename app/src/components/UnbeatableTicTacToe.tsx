@@ -151,7 +151,7 @@ export default function UnbeatableTicTacToe() {
           ]);
           break;
         case "move_complete":
-          const { action } = payload;
+          { const { action } = payload;
           if (action && aiMark) {
             setBoard(prevBoard => {
               const [i, j] = action;
@@ -161,7 +161,7 @@ export default function UnbeatableTicTacToe() {
             });
           }
           setThinking(false);
-          break;
+          break; }
       }
     };
 
